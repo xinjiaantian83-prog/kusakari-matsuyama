@@ -31,3 +31,16 @@
 .contact small{color:#555;opacity:1}
 footer{background:#292929;color:#d7d7d7}
 .fixed-contact a:first-child{color:#202020;border-color:#303030;background:#fff}
+
+/* Construction case */
+.case-photo{position:relative}
+.case-image{position:relative;aspect-ratio:4/3;overflow:hidden;background:#ddd}
+.case-image img{display:block;width:100%;height:100%;object-fit:cover}
+.case-image span{position:absolute;top:12px;left:12px;padding:5px 10px;background:rgba(20,20,20,.86);color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.14em}
+.case-photo figcaption{color:#242424}
+.case-details{margin:22px 0 0;padding:5px 20px;background:#fff;border:1px solid #d7d7d7;border-radius:14px}
+.case-details div{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-bottom:1px solid #e5e5e5}
+.case-details div:last-child{border-bottom:0}
+.case-details dt{color:#666;font-size:.84rem}
+.case-details dd{margin:0;text-align:right;font-weight:700}
+.case-note{margin:10px 2px 0;color:#666;font-size:.78rem}
